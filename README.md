@@ -23,3 +23,4 @@ Prosty, przeglądarkowy system zarządzania parkiem rozrywki.
 Linki:
 - https://github.com/Challengeros2/InzOprogWWJZ
 - https://wwmw.labochat.com
+- https://github.com/Challengeros2/InzOprogWWJZ/blob/main/misc%20file%20exchange/wymagania-v1.1.md
